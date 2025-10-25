@@ -1,0 +1,58 @@
+* {
+    padding: 0px;
+}
+
+#timer {
+
+    background-color: RGB(29, 29, 35);
+    height: 70vh;
+    width: 70vw;
+    text-align: center;
+    padding: 10px;
+
+
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#timer-heading {
+    color: aliceblue;
+
+}
+
+#set-time {
+    background-color: RGB(52, 52, 74);
+    height: 50px;
+    width: 52vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+    border-radius: 8px;
+
+}
+
+.timer-label {
+    color: azure;
+}
+
+.user-int {
+    width: 100px;
+    border-radius: 5px;
+
+}
+
+#start_time {
+    height: 34px;
+    width: 120px;
+    border-radius: 8px;
+    background-color: yellow;
+    color: black;
+    font-weight: bolder;
+}
